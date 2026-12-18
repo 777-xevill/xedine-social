@@ -72,6 +72,9 @@ jobs:
         run: |
           git config user.name "social-autopilot[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # A run can wait hours in the queue, and checkout gives it the list as it was when it was queued.
+          # Start from the newest one: an old list could post something twice, and it ended in a merge conflict.
+          git fetch -q origin main && git reset -q --hard origin/main
           save_state() {
             git add state/
             git diff --cached --quiet && return 0
