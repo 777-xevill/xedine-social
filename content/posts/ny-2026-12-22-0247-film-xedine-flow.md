@@ -1,7 +1,7 @@
 ---
 title: "Xedine: the one and only AI manager for restaurants"
 publish_at: "2026-12-22 02:47"
-platforms: [facebook, instagram, tiktok, youtube]
+platforms: [facebook, instagram, tiktok]
 media: [xedine-flow-16x9-r14-song.mp4]
 video_format: long
 hashtags: [Xedine, RestaurantOwner, RestaurantManagement, RestaurantAI, RestaurantTech]
