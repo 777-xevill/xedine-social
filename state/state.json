@@ -1,10 +1,10 @@
 {
   "heartbeat": "2026-12-14T19:18:47+00:00",
-  "last_tick": "2026-12-24T15:23:22+00:00",
+  "last_tick": "2026-12-24T16:21:19+00:00",
   "platform_last": {
-    "facebook": "2026-12-24T14:02:29+00:00",
-    "instagram": "2026-12-24T14:02:29+00:00",
-    "tiktok": "2026-12-24T14:02:29+00:00",
+    "facebook": "2026-12-24T16:21:19+00:00",
+    "instagram": "2026-12-24T16:21:19+00:00",
+    "tiktok": "2026-12-24T16:21:19+00:00",
     "youtube": "2026-12-24T12:01:36+00:00"
   },
   "posts": {
@@ -1185,7 +1185,33 @@
           "created": "2026-12-22T09:15:33+00:00",
           "due": "2026-12-24T16:00:00+00:00",
           "kind": "scheduled",
-          "platforms": {}
+          "platforms": {
+            "facebook": {
+              "at": "2026-12-24T16:21:19+00:00",
+              "id": "1829472171645387",
+              "status": "published",
+              "url": "https://www.facebook.com/reel/1829472171645387"
+            },
+            "instagram": {
+              "at": "2026-12-24T16:21:19+00:00",
+              "id": "18150198940595313",
+              "status": "published",
+              "url": "https://www.instagram.com/reel/DhVntSMI-Y1/"
+            },
+            "tiktok": {
+              "at": "2026-12-24T16:21:19+00:00",
+              "id": "6b2d46ba780f48bf2a6c318e",
+              "status": "published",
+              "url": "https://publish.buffer.com/"
+            },
+            "youtube": {
+              "at": "2026-12-24T16:21:19+00:00",
+              "attempts": 1,
+              "error": "[youtube] Buffer: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+              "next_at": "2026-12-24T16:41:19+00:00",
+              "status": "retry"
+            }
+          }
         }
       ]
     },
@@ -1423,7 +1449,15 @@
           "created": "2026-12-24T10:31:04+00:00",
           "due": "2026-12-24T16:00:00+00:00",
           "kind": "scheduled",
-          "platforms": {}
+          "platforms": {
+            "youtube": {
+              "at": "2026-12-24T16:21:19+00:00",
+              "attempts": 1,
+              "error": "[youtube] Buffer: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+              "next_at": "2026-12-24T16:41:19+00:00",
+              "status": "retry"
+            }
+          }
         }
       ]
     },
