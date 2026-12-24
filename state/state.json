@@ -1,6 +1,6 @@
 {
   "heartbeat": "2026-12-14T19:18:47+00:00",
-  "last_tick": "2026-12-24T16:37:34+00:00",
+  "last_tick": "2026-12-24T16:42:36+00:00",
   "platform_last": {
     "facebook": "2026-12-24T16:21:19+00:00",
     "instagram": "2026-12-24T16:21:19+00:00",
@@ -1205,10 +1205,10 @@
               "url": "https://publish.buffer.com/"
             },
             "youtube": {
-              "at": "2026-12-24T16:21:19+00:00",
-              "attempts": 1,
+              "at": "2026-12-24T16:42:36+00:00",
+              "attempts": 2,
               "error": "[youtube] Buffer: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-              "next_at": "2026-12-24T16:41:19+00:00",
+              "next_at": "2026-12-24T17:22:36+00:00",
               "status": "retry"
             }
           }
@@ -1451,10 +1451,10 @@
           "kind": "scheduled",
           "platforms": {
             "youtube": {
-              "at": "2026-12-24T16:21:19+00:00",
-              "attempts": 1,
+              "at": "2026-12-24T16:42:36+00:00",
+              "attempts": 2,
               "error": "[youtube] Buffer: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-              "next_at": "2026-12-24T16:41:19+00:00",
+              "next_at": "2026-12-24T17:22:36+00:00",
               "status": "retry"
             }
           }
