@@ -1,10 +1,10 @@
 {
   "heartbeat": "2026-12-14T19:18:47+00:00",
-  "last_tick": "2026-12-25T15:14:48+00:00",
+  "last_tick": "2026-12-25T16:27:37+00:00",
   "platform_last": {
-    "facebook": "2026-12-25T14:03:43+00:00",
-    "instagram": "2026-12-25T14:03:43+00:00",
-    "tiktok": "2026-12-25T14:03:43+00:00",
+    "facebook": "2026-12-25T16:27:37+00:00",
+    "instagram": "2026-12-25T16:27:37+00:00",
+    "tiktok": "2026-12-25T16:27:37+00:00",
     "youtube": "2026-12-25T12:02:54+00:00"
   },
   "posts": {
@@ -1309,9 +1309,29 @@
       "runs": [
         {
           "created": "2026-12-22T09:15:33+00:00",
+          "done": true,
           "due": "2026-12-25T16:00:00+00:00",
           "kind": "scheduled",
-          "platforms": {}
+          "platforms": {
+            "facebook": {
+              "at": "2026-12-25T16:27:37+00:00",
+              "id": "2241760517224242",
+              "status": "published",
+              "url": "https://www.facebook.com/1492972560555202/videos/2241760517224242"
+            },
+            "instagram": {
+              "at": "2026-12-25T16:27:37+00:00",
+              "id": "18119070332271549",
+              "status": "published",
+              "url": "https://www.instagram.com/reel/DhYNTj_A8kR/"
+            },
+            "tiktok": {
+              "at": "2026-12-25T16:27:37+00:00",
+              "id": "6b2e99dd3b7750b7ea9eb6d2",
+              "status": "published",
+              "url": "https://publish.buffer.com/"
+            }
+          }
         }
       ]
     },
@@ -1561,7 +1581,15 @@
           "created": "2026-12-24T10:31:04+00:00",
           "due": "2026-12-25T16:00:00+00:00",
           "kind": "scheduled",
-          "platforms": {}
+          "platforms": {
+            "youtube": {
+              "at": "2026-12-25T16:27:37+00:00",
+              "attempts": 1,
+              "error": "[youtube] Buffer: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+              "next_at": "2026-12-25T16:47:37+00:00",
+              "status": "retry"
+            }
+          }
         }
       ]
     },
