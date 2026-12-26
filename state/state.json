@@ -1,11 +1,11 @@
 {
   "heartbeat": "2026-12-14T19:18:47+00:00",
-  "last_tick": "2026-12-26T02:59:06+00:00",
+  "last_tick": "2026-12-26T03:04:07+00:00",
   "platform_last": {
-    "facebook": "2026-12-25T23:02:13+00:00",
-    "instagram": "2026-12-25T23:02:13+00:00",
-    "tiktok": "2026-12-25T23:02:13+00:00",
-    "youtube": "2026-12-25T12:02:54+00:00"
+    "facebook": "2026-12-26T03:04:07+00:00",
+    "instagram": "2026-12-26T03:04:07+00:00",
+    "tiktok": "2026-12-26T03:04:07+00:00",
+    "youtube": "2026-12-26T03:04:07+00:00"
   },
   "posts": {
     "2026-11-20-1200-v01-money-leak": {
@@ -1369,9 +1369,29 @@
       "runs": [
         {
           "created": "2026-12-22T09:15:33+00:00",
+          "done": true,
           "due": "2026-12-26T03:00:00+00:00",
           "kind": "scheduled",
-          "platforms": {}
+          "platforms": {
+            "facebook": {
+              "at": "2026-12-26T03:04:07+00:00",
+              "id": "1175574858515231",
+              "status": "published",
+              "url": "https://www.facebook.com/1492972560555202/videos/1175574858515231"
+            },
+            "instagram": {
+              "at": "2026-12-26T03:04:07+00:00",
+              "id": "18140841853707565",
+              "status": "published",
+              "url": "https://www.instagram.com/reel/DhZWGtaBgOR/"
+            },
+            "tiktok": {
+              "at": "2026-12-26T03:04:07+00:00",
+              "id": "6b2f2ef91190b2fe84d99c69",
+              "status": "published",
+              "url": "https://publish.buffer.com/"
+            }
+          }
         }
       ]
     },
@@ -1617,9 +1637,17 @@
       "runs": [
         {
           "created": "2026-12-24T10:31:04+00:00",
+          "done": true,
           "due": "2026-12-26T03:00:00+00:00",
           "kind": "scheduled",
-          "platforms": {}
+          "platforms": {
+            "youtube": {
+              "at": "2026-12-26T03:04:07+00:00",
+              "id": "6b2f2f046a8dfd2bf70a9add",
+              "status": "published",
+              "url": "https://publish.buffer.com/"
+            }
+          }
         }
       ]
     },
