@@ -1,11 +1,11 @@
 {
   "heartbeat": "2026-12-14T19:18:47+00:00",
-  "last_tick": "2026-12-26T06:57:43+00:00",
+  "last_tick": "2026-12-26T07:02:45+00:00",
   "platform_last": {
     "facebook": "2026-12-26T03:04:07+00:00",
     "instagram": "2026-12-26T03:04:07+00:00",
     "tiktok": "2026-12-26T03:04:07+00:00",
-    "youtube": "2026-12-26T03:04:07+00:00"
+    "youtube": "2026-12-26T07:02:45+00:00"
   },
   "posts": {
     "2026-11-20-1200-v01-money-leak": {
@@ -1563,9 +1563,17 @@
       "runs": [
         {
           "created": "2026-12-24T10:31:04+00:00",
+          "done": true,
           "due": "2026-12-26T07:00:00+00:00",
           "kind": "scheduled",
-          "platforms": {}
+          "platforms": {
+            "youtube": {
+              "at": "2026-12-26T07:02:45+00:00",
+              "id": "6b2f6696b240e18b87d3a9aa",
+              "status": "published",
+              "url": "https://publish.buffer.com/"
+            }
+          }
         }
       ]
     },
