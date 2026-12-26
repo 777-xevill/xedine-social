@@ -1,6 +1,6 @@
 {
   "heartbeat": "2026-12-14T19:18:47+00:00",
-  "last_tick": "2026-12-26T16:19:32+00:00",
+  "last_tick": "2026-12-26T16:24:33+00:00",
   "platform_last": {
     "facebook": "2026-12-26T16:03:27+00:00",
     "instagram": "2026-12-26T16:03:27+00:00",
@@ -1715,10 +1715,10 @@
           "kind": "scheduled",
           "platforms": {
             "youtube": {
-              "at": "2026-12-26T16:03:27+00:00",
-              "attempts": 1,
+              "at": "2026-12-26T16:24:33+00:00",
+              "attempts": 2,
               "error": "[youtube] Buffer: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-              "next_at": "2026-12-26T16:23:27+00:00",
+              "next_at": "2026-12-26T17:04:33+00:00",
               "status": "retry"
             }
           }
