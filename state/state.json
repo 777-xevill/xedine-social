@@ -1,10 +1,10 @@
 {
   "heartbeat": "2026-12-14T19:18:47+00:00",
-  "last_tick": "2026-12-27T22:58:38+00:00",
+  "last_tick": "2026-12-27T23:03:40+00:00",
   "platform_last": {
-    "facebook": "2026-12-27T16:54:20+00:00",
-    "instagram": "2026-12-27T16:54:20+00:00",
-    "tiktok": "2026-12-27T16:54:20+00:00",
+    "facebook": "2026-12-27T23:03:40+00:00",
+    "instagram": "2026-12-27T23:03:40+00:00",
+    "tiktok": "2026-12-27T23:03:40+00:00",
     "youtube": "2026-12-27T16:54:20+00:00"
   },
   "posts": {
@@ -1579,9 +1579,29 @@
       "runs": [
         {
           "created": "2026-12-21T20:51:23+00:00",
+          "done": true,
           "due": "2026-12-27T23:00:00+00:00",
           "kind": "scheduled",
-          "platforms": {}
+          "platforms": {
+            "facebook": {
+              "at": "2026-12-27T23:03:40+00:00",
+              "id": "1492972560555202_122118479583557961",
+              "status": "published",
+              "url": "https://www.facebook.com/1492972560555202_122118479583557961"
+            },
+            "instagram": {
+              "at": "2026-12-27T23:03:40+00:00",
+              "id": "18103313306671522",
+              "status": "published",
+              "url": "https://www.instagram.com/p/DheEGr_D9uy/"
+            },
+            "tiktok": {
+              "at": "2026-12-27T23:03:40+00:00",
+              "id": "6b319965cd21efd262c84fd1",
+              "status": "published",
+              "url": "https://publish.buffer.com/"
+            }
+          }
         }
       ]
     },
