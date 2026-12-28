@@ -1,11 +1,11 @@
 {
   "heartbeat": "2026-12-14T19:18:47+00:00",
-  "last_tick": "2026-12-28T02:55:50+00:00",
+  "last_tick": "2026-12-28T03:00:52+00:00",
   "platform_last": {
-    "facebook": "2026-12-27T23:03:40+00:00",
-    "instagram": "2026-12-27T23:03:40+00:00",
-    "tiktok": "2026-12-27T23:03:40+00:00",
-    "youtube": "2026-12-27T16:54:20+00:00"
+    "facebook": "2026-12-28T03:00:52+00:00",
+    "instagram": "2026-12-28T03:00:52+00:00",
+    "tiktok": "2026-12-28T03:00:52+00:00",
+    "youtube": "2026-12-28T03:00:52+00:00"
   },
   "posts": {
     "2026-11-20-1200-v01-money-leak": {
@@ -1609,9 +1609,35 @@
       "runs": [
         {
           "created": "2026-12-22T09:15:33+00:00",
+          "done": true,
           "due": "2026-12-28T03:00:00+00:00",
           "kind": "scheduled",
-          "platforms": {}
+          "platforms": {
+            "facebook": {
+              "at": "2026-12-28T03:00:52+00:00",
+              "id": "1241457485540050",
+              "status": "published",
+              "url": "https://www.facebook.com/reel/1241457485540050"
+            },
+            "instagram": {
+              "at": "2026-12-28T03:00:52+00:00",
+              "id": "18160032169537606",
+              "status": "published",
+              "url": "https://www.instagram.com/reel/DhefR6uMyyx/"
+            },
+            "tiktok": {
+              "at": "2026-12-28T03:00:52+00:00",
+              "id": "6b31d130ff2c8162daac555b",
+              "status": "published",
+              "url": "https://publish.buffer.com/"
+            },
+            "youtube": {
+              "at": "2026-12-28T03:00:52+00:00",
+              "id": "6b31d13b31208f43e1d12843",
+              "status": "published",
+              "url": "https://publish.buffer.com/"
+            }
+          }
         }
       ]
     },
